@@ -26,7 +26,7 @@ struct HomeView: View {
             .navigationDestination(item: $selected) { ref in
                 WorkoutDetailView(workout: WorkoutPlanner.day(ref.day, level: ref.level))
             }
-            .sheet(isPresented: $showPaywall) { PaywallView() }
+            .sheet(isPresented: $showPaywall) { PaywallView().environmentObject(store) }
         }
     }
 

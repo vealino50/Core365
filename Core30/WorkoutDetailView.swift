@@ -18,7 +18,9 @@ struct WorkoutDetailView: View {
         .navigationTitle(L("Día \(workout.day)", "Day \(workout.day)"))
         .navigationBarTitleDisplayMode(.inline)
         .sheet(item: $info) { ex in ExerciseInfoView(exercise: ex) }
-        .fullScreenCover(isPresented: $playing) { WorkoutPlayerView(workout: workout) }
+        .fullScreenCover(isPresented: $playing) {
+            WorkoutPlayerView(workout: workout).environmentObject(progress)
+        }
     }
 
     private var restDay: some View {

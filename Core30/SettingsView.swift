@@ -90,7 +90,7 @@ struct SettingsView: View {
                 }
             }
             .navigationTitle(L("Ajustes", "Settings"))
-            .sheet(isPresented: $showPaywall) { PaywallView() }
+            .sheet(isPresented: $showPaywall) { PaywallView().environmentObject(store) }
             .manageSubscriptionsSheet(isPresented: $manageSubs)
             .confirmationDialog(L("¿Borrar todo tu progreso?", "Erase all your progress?"),
                                 isPresented: $confirmReset, titleVisibility: .visible) {
