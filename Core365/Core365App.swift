@@ -1,7 +1,7 @@
 import SwiftUI
 
 @main
-struct Core30App: App {
+struct Core365App: App {
     @StateObject private var store = StoreManager()
     @StateObject private var progress = ProgressStore()
     @AppStorage("onboarded") private var onboarded = false

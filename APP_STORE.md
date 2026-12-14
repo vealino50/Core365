@@ -1,26 +1,26 @@
 # Textos para App Store Connect
 
 ## Datos generales
-- **Bundle ID:** com.hrc.core30
-- **SKU:** core30
+- **Bundle ID:** com.hrc.core365
+- **SKU:** core365
 - **Categoría principal:** Salud y forma física (Health & Fitness)
 - **Precio de la app:** Gratis (con compra dentro de la app)
 - **Desarrollador que se muestra:** HRC
 - **Edad:** 4+
 
 ## Suscripción (In-App Purchase → Subscriptions)
-- **Grupo de suscripción:** Core30 Pro
-- **Product ID:** `com.hrc.core30.pro.monthly`  ← debe ser exactamente este
+- **Grupo de suscripción:** Core365 Pro
+- **Product ID:** `com.hrc.core365.pro.monthly`  ← debe ser exactamente este
 - **Duración:** 1 mes
 - **Precio:** $4.99 USD
 - **Oferta de introducción (recomendada):** Prueba gratis de 7 días
-- **Nombre visible (ES):** Core30 Pro mensual — **Descripción:** Planes Intermedio y Avanzado, sin anuncios.
-- **Nombre visible (EN):** Core30 Pro Monthly — **Description:** Intermediate and Advanced plans, no ads.
+- **Nombre visible (ES):** Core365 Pro mensual — **Descripción:** Planes Intermedio y Avanzado, sin anuncios.
+- **Nombre visible (EN):** Core365 Pro Monthly — **Description:** Intermediate and Advanced plans, no ads.
 
 ---
 
 ## English (U.S.)
-**Name (30 chars max):** Core30: Abs Workout at Home
+**Name (30 chars max):** Core365: Abs Workout at Home
 **Subtitle:** 30-Day Six Pack Plan, No Ads
 **Keywords:** abs,six pack,core,workout,home workout,plank,fitness,30 day,belly,exercise,crunches,trainer
 **Promotional text:** Free 30-day Beginner plan forever. No ads, no account, no surprise charges.
@@ -54,7 +54,7 @@ Check with your doctor before starting any exercise program.
 ---
 
 ## Español (México)
-**Nombre (máx. 30):** Core30: Abdominales en Casa
+**Nombre (máx. 30):** Core365: Abdominales en Casa
 **Subtítulo:** Plan de 30 días sin anuncios
 **Palabras clave:** abdominales,abdomen,six pack,ejercicio,rutina,casa,plancha,cintura,fitness,30 dias,entrenar
 **Texto promocional:** Plan Principiante de 30 días gratis para siempre. Sin anuncios, sin cuenta, sin cobros por sorpresa.

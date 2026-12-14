@@ -1,9 +1,9 @@
-# Core30 — Privacy Policy / Política de privacidad
+# Core365 — Privacy Policy / Política de privacidad
 
 _Last updated / Última actualización: December 13, 2026_
 
 ## English
-Core30 (by HRC) does **not** collect, store on servers, sell or share any personal data.
+Core365 (by HRC) does **not** collect, store on servers, sell or share any personal data.
 - No account is required.
 - Your workout progress, streaks and settings are saved **only on your device**.
 - The app has **no ads** and **no third-party tracking or analytics**.
@@ -14,7 +14,7 @@ If you delete the app, your data is deleted with it.
 Contact: open an issue on this repository or write to the developer email listed on the App Store page.
 
 ## Español
-Core30 (de HRC) **no** recoge, guarda en servidores, vende ni comparte datos personales.
+Core365 (de HRC) **no** recoge, guarda en servidores, vende ni comparte datos personales.
 - No hace falta crear una cuenta.
 - Tu progreso, rachas y ajustes se guardan **solo en tu teléfono**.
 - La app **no tiene anuncios** ni **rastreo o analíticas de terceros**.

@@ -2,7 +2,7 @@ import SwiftUI
 
 enum Links {
     // Cambia esta dirección por la de tu política de privacidad publicada.
-    static let privacy = URL(string: "https://github.com/vealino50/Core30/blob/main/PRIVACY.md")!
+    static let privacy = URL(string: "https://github.com/vealino50/Core365/blob/main/PRIVACY.md")!
     static let terms = URL(string: "https://www.apple.com/legal/internet-services/itunes/dev/stdeula/")!
 }
 
@@ -21,7 +21,7 @@ struct PaywallView: View {
                         .symbolEffect(.bounce, value: store.isPro)
                         .padding(.top)
 
-                    Text("Core30 Pro").font(.largeTitle.bold())
+                    Text("Core365 Pro").font(.largeTitle.bold())
 
                     if store.isPro {
                         Text(L("¡Ya eres Pro! Gracias por apoyar la app. 🙌", "You're Pro! Thanks for supporting the app. 🙌"))

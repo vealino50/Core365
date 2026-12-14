@@ -21,7 +21,7 @@ final class ProgressStore: ObservableObject {
     @Published private(set) var sessions: [SessionRecord] = []
     @Published private(set) var completed: [String: Set<Int>] = [:]
 
-    private let key = "core30.progress.v1"
+    private let key = "core365.progress.v1"
 
     private struct Saved: Codable {
         var sessions: [SessionRecord]

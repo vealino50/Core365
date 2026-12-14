@@ -24,7 +24,7 @@ struct SettingsView: View {
     var body: some View {
         NavigationStack {
             Form {
-                Section("Core30 Pro") {
+                Section("Core365 Pro") {
                     HStack {
                         Text(L("Estado", "Status"))
                         Spacer()
@@ -36,7 +36,7 @@ struct SettingsView: View {
                             manageSubs = true
                         }
                     } else {
-                        Button(L("Ver Core30 Pro", "See Core30 Pro")) { showPaywall = true }
+                        Button(L("Ver Core365 Pro", "See Core365 Pro")) { showPaywall = true }
                     }
                     Button(L("Restaurar compras", "Restore purchases")) {
                         Task { await store.restore() }
@@ -86,7 +86,7 @@ struct SettingsView: View {
                         .font(.caption)
                         .foregroundStyle(.secondary)
                 } footer: {
-                    Text("Core30 · HRC")
+                    Text("Core365 · HRC")
                 }
             }
             .navigationTitle(L("Ajustes", "Settings"))

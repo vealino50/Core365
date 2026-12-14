@@ -5,7 +5,7 @@ import StoreKit
 @MainActor
 final class StoreManager: ObservableObject {
     /// Debe ser IGUAL al ID que crees en App Store Connect.
-    static let monthlyID = "com.hrc.core30.pro.monthly"
+    static let monthlyID = "com.hrc.core365.pro.monthly"
 
     @Published private(set) var product: Product?
     @Published private(set) var isPro = false

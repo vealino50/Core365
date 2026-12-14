@@ -22,7 +22,7 @@ struct HomeView: View {
                 }
                 .padding()
             }
-            .navigationTitle("Core30")
+            .navigationTitle("Core365")
             .navigationDestination(item: $selected) { ref in
                 WorkoutDetailView(workout: WorkoutPlanner.day(ref.day, level: ref.level))
             }
