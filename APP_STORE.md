@@ -20,15 +20,15 @@
 ---
 
 ## English (U.S.)
-**Name (30 chars max):** Core365: Abs Workout at Home
-**Subtitle:** 30-Day Six Pack Plan, No Ads
-**Keywords:** abs,six pack,core,workout,home workout,plank,fitness,30 day,belly,exercise,crunches,trainer
+**Name (30 chars max):** Abs Workout at Home - Core365
+**Subtitle:** Six Pack & Core: 30 Day Plan
+**Keywords:** exercise,plank,crunch,belly,stomach,fitness,trainer,beginner,stretch,routine,men,women,tummy,daily
 **Promotional text:** Free 30-day Beginner plan forever. No ads, no account, no surprise charges.
 
 **Description:**
 Get a stronger core in 30 days with short home workouts — no equipment needed.
 
-WHY CORE30 IS DIFFERENT
+WHY CORE365 IS DIFFERENT
 • The full 30-day Beginner plan is FREE forever
 • NO ADS. Ever.
 • NO ACCOUNT needed — just open and train
@@ -43,7 +43,7 @@ FEATURES
 • Daily reminders and streaks to build the habit
 • Progress charts, minutes and estimated calories
 
-CORE30 PRO — $4.99/month
+CORE365 PRO — $4.99/month
 • Intermediate and Advanced 30-day plans
 • More exercises and more intensity
 Payment is charged to your Apple Account. The subscription renews automatically unless canceled at least 24 hours before the end of the current period. Manage or cancel anytime in your Apple Account settings.
@@ -54,15 +54,15 @@ Check with your doctor before starting any exercise program.
 ---
 
 ## Español (México)
-**Nombre (máx. 30):** Core365: Abdominales en Casa
-**Subtítulo:** Plan de 30 días sin anuncios
-**Palabras clave:** abdominales,abdomen,six pack,ejercicio,rutina,casa,plancha,cintura,fitness,30 dias,entrenar
+**Nombre (máx. 30):** Abdominales en Casa - Core365
+**Subtítulo:** Six Pack: rutina de 30 días
+**Palabras clave:** ejercicio,abdomen,plancha,cintura,fitness,entrenar,core,principiante,barriga,gym,reto,mujer,hombre
 **Texto promocional:** Plan Principiante de 30 días gratis para siempre. Sin anuncios, sin cuenta, sin cobros por sorpresa.
 
 **Descripción:**
 Ten un abdomen más fuerte en 30 días con rutinas cortas en casa, sin equipo.
 
-POR QUÉ CORE30 ES DIFERENTE
+POR QUÉ CORE365 ES DIFERENTE
 • El plan Principiante de 30 días es GRATIS para siempre
 • SIN ANUNCIOS. Nunca.
 • SIN CREAR CUENTA: abre la app y entrena
@@ -77,7 +77,7 @@ FUNCIONES
 • Recordatorios diarios y rachas para crear el hábito
 • Gráficas de progreso, minutos y calorías aproximadas
 
-CORE30 PRO — $4.99 al mes
+CORE365 PRO — $4.99 al mes
 • Planes Intermedio y Avanzado de 30 días
 • Más ejercicios y más intensidad
 El pago se cobra a tu cuenta de Apple. La suscripción se renueva sola a menos que la canceles al menos 24 horas antes de que termine el periodo. Puedes administrarla o cancelarla en los ajustes de tu cuenta de Apple.
